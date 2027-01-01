@@ -1,2 +1,2 @@
-# tv-apps
-OrangeboxTV-specific apps for the App Market
+# OrangeBox TVApps Repo
+This repository hosts reviewed applications published to the app market of OrangeBoxTV
